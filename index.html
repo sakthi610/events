@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Events</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="assets/logo.png" type="image/icon type">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <img src="load.gif" alt="Loading...">
+  </div>
+ 
+   <div id="content" style="display:none;">
+    
+
+ <!-- TARS + Instructions Overlay -->
+<div class="tars-overlay" id="tarsOverlay">
+  <div class="tars-box">
+    <img src="assets/tars.png" alt="TARS" class="tars-character">
+    <div class="tars-bubble">
+      <h2>INSTRUCTIONS</h2>
+      <ul>
+        <li> Each team must have <b>3 members (mandatory)</b>.</li>
+        <li> Individual registration is required for all participants.</li>
+        <li> Team members should use the <b>same team name</b>.</li>
+        <li> Only one event at a time when parallel events are running.</li>
+        <li> Winners decided by judges appointed by committee.</li>
+        <li> Decisions are <b>final and binding</b>.</li>
+        <li> Food and snacks will be provided 🍴.</li>
+        <li> Contact organizers for any doubts.</li>
+      </ul>
+      <button id="ackBtn">Acknowledge</button>
+    </div>
+  </div>
+</div>
+ </div>
+ <div class="header">
+  <div class="nav slide-in-blurred-top">
+            <div class="logo">
+                <a href="index.html"><img src="assets/logo.png" alt="sygnels-logo"></a>
+            </div>
+             <div class="hamburger">
+               <i class="fa fa-bars"></i>
+            </div>
+            <div class="links">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="fire.html">EVENTS</a></li>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                    <li><a href="fire.html">REGISTER</a></li>
+                </ul>
+            </div>
+        </div>
+        </div>
+    <main class="universe state-events">
+
+        <h1 class="main-title">EVENTS</h1>
+
+        <div class="orbit-container">
+            <img src="assets/orbit.png" alt="Orbit Path">
+        </div>
+
+        <div class="planets-container">
+            <a href="events.html" class="planet" data-planet="events">
+                <img src="assets/event_planet.jpg" alt="Events Planet">
+            </a>
+
+            <a href="special_events.html" class="planet" data-planet="special">
+                <img src="assets/special_planet.jpg" alt="Special Events Planet">
+            </a>
+
+            <a href="workshop.html" class="planet" data-planet="workshop">
+                <img src="assets/workshop_planet.jpg" alt="Workshop Planet">
+            </a>
+        </div>
+
+        <div class="side-label left" data-label-for="special">SPECIAL EVENTS</div>
+        <div class="side-label right" data-label-for="workshop">WORKSHOP</div>
+        <div class="side-label left" data-label-for="workshop">WORKSHOP</div>
+        <div class="side-label right" data-label-for="special">SPECIAL EVENTS</div>
+        <div class="side-label left" data-label-for="events">EVENTS</div>
+        <div class="side-label right" data-label-for="events">EVENTS</div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
